@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Mohit Yadav
 
-**Salesforce Developer · Apex · Lightning Web Components · REST APIs**
+**Salesforce Developer · Apex · Lightning Web Components · REST APIs · Managed 2GP**
 
 I build Salesforce applications for sales and insurance teams. My work spans the screens people use to manage opportunities, the Apex logic behind quote workflows, and the APIs that connect Salesforce to external systems.
 
@@ -8,11 +8,20 @@ I build Salesforce applications for sales and insurance teams. My work spans the
 
 ## ☁️ Salesforce projects
 
-### Insurance quoting
+### Insurance quoting · End-to-end REST API integration
 
-I work on quote creation, renewal, and copying in Salesforce. One challenge is keeping quotes for multiple markets together. I worked on logic that links each regional quote to a parent quote and rolls back the entire set if any child record fails to save.
+I built the **client-side and server-side integration for the entire insurance quoting module**, connecting Salesforce to an external insurance platform. Users can create, renew, and copy quotes directly in Salesforce.
 
-I also use Custom Metadata and Custom Settings so admins can configure field mappings and filters without editing Apex.
+- **Quote creation** — When a user creates a quote in Salesforce, the integration creates a corresponding quote on the client’s server and links the two records using the external quote ID.
+- **Custom Quote Line Item (QLI) table** — I maintain the table that displays all plans and packages for each quote directly in Salesforce, using data from the client’s server.
+- **Lightning Web Components** — I built the screens for selecting accounts, markets, and plans, and added validation for effective dates and required inputs.
+- **Apex and REST APIs** — I built JSON requests, handled API responses and errors, and mapped external account and quote IDs to Salesforce records.
+- **Multi-market quotes** — I linked regional quotes to a parent quote and added rollback logic so a failed child record leaves no partial quote hierarchy in Salesforce.
+- **Configuration** — I used Custom Metadata and Custom Settings so admins can adjust field mappings and filters without changing Apex code.
+
+### Second-generation managed packages (2GP)
+
+I managed the **full Salesforce packaging and release process**. I set up scratch orgs for development and testing, created the managed package, and used Salesforce CLI to build and track package versions. I resolved metadata dependency and Apex test coverage issues before promoting validated versions to **Released** status.
 
 ### Opportunity dashboard
 
@@ -39,7 +48,7 @@ I used Apex and Named Credentials to connect Salesforce to Google Calendar. I wo
 
 ## 🌱 A little more about me
 
-My academic background is in AI and Data Science at Teerthanker Mahaveer University. I'm currently exploring how Salesforce Digital Insurance connects with external quoting systems. Outside work, I enjoy teaching math, physics, and computing, and spending time with my Labrador, Simba.
+My academic background is in AI and Data Science at Teerthanker Mahaveer University. Outside work, I enjoy teaching math, physics, and computing, and spending time with my Labrador, Simba.
 
 <details>
 <summary>📈 GitHub stats</summary>
