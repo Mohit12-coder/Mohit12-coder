@@ -41,11 +41,6 @@ I used Apex and Named Credentials to connect Salesforce to Google Calendar. I wo
 | Packaging and releases | Second-generation managed packages (2GP), scratch orgs, Salesforce CLI, Git, Azure DevOps |
 | Other languages and tools | Java, Python, MySQL, Docker, VS Code, IntelliJ IDEA |
 
-## 📂 Public repositories
-
-- [Java Docker](https://github.com/Mohit12-coder/java-Docker) — A starter project for running a Java application in a Docker container.
-- [Java Music Player](https://github.com/Mohit12-coder/Music-Player-using-JAVA-OOPs) — A console-based playlist manager that uses object-oriented Java to organize albums and tracks.
-
 ## 🌱 A little more about me
 
 My academic background is in AI and Data Science at Teerthanker Mahaveer University. Outside work, I enjoy teaching math, physics, and computing, and spending time with my Labrador, Simba.
